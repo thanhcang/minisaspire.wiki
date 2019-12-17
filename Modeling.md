@@ -46,10 +46,10 @@ user2 | PUT | user | update user details | user owner
 ### Loan
 Code | Method | URL| Description | Permission | Policy
 ------------ | -------------|-------------| ------------- | ------------- | -------------
-Loan1 | GET  | loans/{UserUUID} | get all loans of user| admin, user| User only get loans is activation
-Loan2 | GET  | loans/{loanUUID} | get a loan details | admin, user | User only get owner and it is activation
-Loan3 | POST | loans | create a new loan | admin | 
-Loan4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
-Loan5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have status is draft
-Loan6 | PUT | loans/{loanUUID}/repayment | User repay a loan | user | user owner and loan is activation
-Loan7 | PUT | loans/{loanUUID}/accuracy | admin is accuracy user paid their loan| admin|
+L1 | GET  | loans/{UserUUID} | get all loans of user| admin, user| User only get loans is activation
+L2 | GET  | loans/{loanUUID} | get a loan details | admin, user | User only get owner and it is activation
+L3 | POST | loans | create a new loan | admin | 
+L4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
+L5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have status is draft
+L6 | PUT | loans/{loanUUID}/repayment | User repay a loan | user | user owner and loan is activation
+L7 | PUT | loans/{loanUUID}/accuracy | admin is accuracy user paid their loan| admin|
