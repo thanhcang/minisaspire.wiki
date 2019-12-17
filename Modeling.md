@@ -21,7 +21,7 @@ Build a simple API that allows to handle user loans. Necessary entities will hav
 - Restfull Apis
 
 ### Follow
-<img src="https://www.plantuml.com/plantuml/img/VP71YiCm34Jl_eevjeVq4qgNlIvxAFG3l8cS618fo0ebVx-ssvHIIYycZ3Hlnl4fcLTRfj6vtIKHR23uUHvZwoqAx-4Joc3lN3uLJTCSxy9NDqL-5XoB4KOA1WceOmSq-5RACExXmNJ5aZcl-YYU4KHlG-8EbOKxKsC_LEXby_v8dyDDaDPaD5NjJBDV9sAhf7AJWdtGNbctqjdtAnR3MgFX_sGnv9zYIofB3yhRFIRgIWajoLjgr0-EG5JtEWf1itbhV8qse1KszQqTdZgVycT-ddy0">]
+<img src="https://www.plantuml.com/plantuml/img/VP71YiCm34Jl_eevjeVq4qgNlIvxAFG3l8cS618fo0ebVx-ssvHIIYycZ3Hlnl4fcLTRfj6vtIKHR23uUHvZwoqAx-4Joc3lN3uLJTCSxy9NDqL-5XoB4KOA1WceOmSq-5RACExXmNJ5aZcl-YYU4KHlG-8EbOKxKsC_LEXby_v8dyDDaDPaD5NjJBDV9sAhf7AJWdtGNbctqjdtAnR3MgFX_sGnv9zYIofB3yhRFIRgIWajoLjgr0-EG5JtEWf1itbhV8qse1KszQqTdZgVycT-ddy0">
 
 ### APIS
 ### 1. Authentication
