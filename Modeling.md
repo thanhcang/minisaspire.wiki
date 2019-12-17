@@ -20,7 +20,7 @@ Build a simple API that allows to handle user loans. Necessary entities will hav
 - Mysql
 - Restfull Apis
 
-### System Follow
+### Follow
 <img src="https://www.plantuml.com/plantuml/img/VP71YiCm34Jl_eevjeVq4qgNlIvxAFG3l8cS618fo0ebVx-ssvHIIYycZ3Hlnl4fcLTRfj6vtIKHR23uUHvZwoqAx-4Joc3lN3uLJTCSxy9NDqL-5XoB4KOA1WceOmSq-5RACExXmNJ5aZcl-YYU4KHlG-8EbOKxKsC_LEXby_v8dyDDaDPaD5NjJBDV9sAhf7AJWdtGNbctqjdtAnR3MgFX_sGnv9zYIofB3yhRFIRgIWajoLjgr0-EG5JtEWf1itbhV8qse1KszQqTdZgVycT-ddy0">]
 
 ### APIS
@@ -34,12 +34,22 @@ auth2| PUT| /auth/signout | User logout to system |
 Code | Method | URL| Description| Policy
 ------------ | -------------| -------------| ------------- | -------------
 inapp1 | GET | notifies | get all notification of user 
+inapp2 | GET | notifies/{notifyUUID}| get a notify | user owner
 inapp2 | PUT | notifies/{notifyUUID}| mark read a notify | user owner
 
 ### 3. User
-Code | Method | URL| Description |Policy | Permission
------------- | -------------|-------------| -------------| -------------| -------------
-user1 | GET | user | get user details | user owner and user is login
-user2 | PUT | user | update user details | user owner and user is login
-user3 | PUT | user/pay
+Code | Method | URL| Description | Policy
+------------ | -------------|-------------| ------------- | -------------
+user1 | GET | user | get user details | 
+user2 | PUT | user | update user details | user owner 
 
+### Loan
+Code | Method | URL| Description | Permission | Policy
+------------ | -------------|-------------| ------------- | ------------- | -------------
+Loan1 | GET  | loans/{UserUUID} | get all loans of user| admin, user| User only get loans is activation
+Loan2 | GET  | loans/{loanUUID} | get a loan details | admin, user | User only get owner and it is activation
+Loan3 | POST | loans | create a new loan | admin | 
+Loan4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
+Loan5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have status is draft
+Loan6 | PUT | loans/{loanUUID}/repayment | User repay a loan | user | user owner and loan is activation
+Loan7 | PUT | loans/{loanUUID}/accuracy | admin is accuracy user paid their loan| admin| 
