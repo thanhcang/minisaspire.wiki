@@ -51,5 +51,8 @@ L2 | GET  | loans/{loanUUID} | get a loan details | admin, user | User only get 
 L3 | POST | loans | create a new loan | admin | 
 L4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
 L5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have status is draft
-L6 | PUT | loans/{loanUUID}/repayment | User repay a loan | user | user owner and loan is activation
-L7 | PUT | loans/{loanUUID}/accuracy | admin is accuracy user paid their loan| admin|
+
+### Repayments
+Code | Method | URL| Description | Permission | Policy
+------------ | -------------|-------------| ------------- | ------------- | -------------
+RP1 | PUT | repayments/{repayUUID} | User pay by periodic time  | user | Loan is activation and it is not pay yet
