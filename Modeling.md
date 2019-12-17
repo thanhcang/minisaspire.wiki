@@ -20,5 +20,26 @@ Build a simple API that allows to handle user loans. Necessary entities will hav
 - Mysql
 - Restfull Apis
 
-### Follow
+### System Follow
 <img src="https://www.plantuml.com/plantuml/img/VP71YiCm34Jl_eevjeVq4qgNlIvxAFG3l8cS618fo0ebVx-ssvHIIYycZ3Hlnl4fcLTRfj6vtIKHR23uUHvZwoqAx-4Joc3lN3uLJTCSxy9NDqL-5XoB4KOA1WceOmSq-5RACExXmNJ5aZcl-YYU4KHlG-8EbOKxKsC_LEXby_v8dyDDaDPaD5NjJBDV9sAhf7AJWdtGNbctqjdtAnR3MgFX_sGnv9zYIofB3yhRFIRgIWajoLjgr0-EG5JtEWf1itbhV8qse1KszQqTdZgVycT-ddy0">]
+
+### APIS
+### 1. Authentication
+Code | Method | URL| Description | Policy
+------------ | -------------| -------------| -------------| -------------
+auth1| Post| /auth/signin | User login to system | User was created by admin
+auth2| PUT| /auth/signout | User logout to system |
+
+### 2. In-app notification
+Code | Method | URL| Description| Policy
+------------ | -------------| -------------| ------------- | -------------
+inapp1 | GET | notifies | get all notification of user 
+inapp2 | PUT | notifies/{notifyUUID}| mark read a notify | user owner
+
+### 3. User
+Code | Method | URL| Description |Policy | Permission
+------------ | -------------|-------------| -------------| -------------| -------------
+user1 | GET | user | get user details | user owner and user is login
+user2 | PUT | user | update user details | user owner and user is login
+user3 | PUT | user/pay
+
