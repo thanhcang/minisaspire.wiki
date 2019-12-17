@@ -56,11 +56,13 @@ L2 | GET  | loans/{loanUUID} | get a loan details | admin, user | User only get 
 L3 | POST | loans/{UserUUID} | create a new loan | admin | 
 L4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
 L5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have status is draft
+L6 | POST | loans/template | create a template for loan | admin |
+L7 | PUT | loans/template | update a template of loan | admin |
 
 ### Repayments
 Code | Method | URL| Description | Permission | Policy
 ------------ | -------------|-------------| ------------- | ------------- | -------------
-RP1 | PUT | repayments/{repayUUID} | User pay by periodic time  | user | Loan is activation and it is not pay yet
+RP1 | PUT | repayments/{repayUUID} | User pay by period time  | user | Loan is activation and it is not pay yet
 
 ## Events
 Code | Name | Description
@@ -70,3 +72,8 @@ EV2 | created_loan | send email, push notification to user
 EV3 | activation_loan| send email, push notification to user
 EV3 | repayment_loan_section| push notification to user, send email to admin.
 EV4 | paid_loan | push notification to user, send email to admin about user paid their loan
+
+## Crons
+Code | Name | Description
+------------ | -------------|-------------
+CT1 | request_user_pay | send email, notify in app to user warning they are in payments period
