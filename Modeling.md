@@ -27,6 +27,8 @@ Build a simple API that allows to handle user loans. Necessary entities will hav
 <img src="https://www.plantuml.com/plantuml/img/TP91JyCm38NFpQ_miJqWxgs4XWO8RcEQk4UfnoAIE3YfK8Nstt7QRHIXvL0fpv_wdksiKjQS1-yKjC-xtQPJS7C7M_mSC6N813f6qQ90DbiAS1yZVAkgtTAGaJjGrM_Dsxvt-AKP2m80TW-rEQ3vW8ZiRKf2DG3vW07g4LCpKGfE1rt2Ug_bsrmqW9IfH3WpeRTxLHrLjNJUaBDc5DU2L0lRIVzhEI5Bs-lM_-slHrXJo4pE8I-QVzFEzdggluGuvDISaa1lKzGc7ygC3NclGm_487FdSHvBYGJrqvof2D1kCKKA8YCpSGAFAUbtxERodBGw9-oaHGbPAhAlzUnn-reCX98j6-qSC4PADXEF4DcG_10aiExAYYybkQcZKijc6H_8Qnkcn_0OH1TAc9LuotFw0G00">
 
 ### Entities
+src="https://www.plantuml.com/plantuml/img/jLRRRk8m47tdA_m8k_03UIfI5ssbgaMzV82R311jOYDVYb2r_xuUZvtOIQ2hhVO9SsPyvdB60pVQS6LisyncPSErPgyQb6OVCyPMhAvOmMfXO0_A0zRMLS6qKRNOUm1QNZSPSdGa9wboDy5Ro01UcleTdDERb8r7IWNSGBKs1QlSmTGjKCWZVXt1fHH6sT98DITQ7sCPOb1U2nSIcftp_-vAcI_y0Tt2qJk5isk3gKicu3H_W1CsuVRbaLL6afcocB_wZv6rF72nXsseF7Z5hvtdxzZYUyb5t-Bf3jSgTCgwO7SEyhfGxrff1VP3shU6kb5PvTAN8kV2im9jdbmscJjN2XDkGPWDv2RiWzM5p_7PdqddtGv8iesIxL2BgzADSQUTZk9XMQ76PSWZ5BYCjNJLTGvfOVsjh2YMoThoNu29lq1xR518fp5M6B5CJGrcxMkTJsYFjoue6id_Ljd_gkC_Q18b-KhRqoUNzFvhd7sVd-38pmX_kg7YeccSClXyl4ANskva4nkfjlnCNOahol8jHxeEAsMBqRDLbdHkCBzupNC_xXprQ20_Sy-cYzvYg3e-qhJm2G79ZU9cAaH35o5PUHWXNUnXNCTBt97kmVoW7Jh27_oQxU0kKhv1Fwum4yFmPhfLm-s9Nno77hW-T1jvqR4cK5hzS1a4QfmUX8hyXPCHjnRjvOxzFlWd0T4-BYEkaH1dwjrVVlZNNZu5lGryIHvt2LS2hpCYIfH-d-Hg5VuC5Emdrsw2n7cMF42qasTYJqRrMsAlHTdO2cR4XvPaugRC-PXSzaZ7eVSA5OGu0srxjzuh4oNXkG5HkVz6Vm00"
+
 ### APIS
 ### 1. Authentication
 Code | Method | URL| Description | Policy
@@ -56,8 +58,13 @@ L2 | GET  | loans/{loanUUID} | get a loan details | admin, user | User only get 
 L3 | POST | loans/{UserUUID} | create a new loan | admin | 
 L4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
 L5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have status is draft
-L6 | POST | loans/template | create a template for loan | admin |
-L7 | PUT | loans/template | update a template of loan | admin |
+
+### Loan Template
+Code | Method | URL| Description | Permission
+------------ | -------------|-------------| ------------- | -------------
+LT1 | POST | templates | create a template for loan | admin
+LT2 | PUT | templates/{templateUUID}| update a template of loan | admin
+LT3 | GET | templates| Get all template Loans| admin
 
 ### Repayments
 Code | Method | URL| Description | Permission | Policy
