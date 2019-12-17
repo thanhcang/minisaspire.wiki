@@ -45,12 +45,13 @@ inapp2 | PUT | notifies/{notifyUUID}| mark read a notify | user owner
 Code | Method | URL| Description | Policy
 ------------ | -------------|-------------| ------------- | -------------
 user1 | GET | user | get user details | 
-user2 | PUT | user | update user details | user owner 
+user2 | PUT | user | update user details | user owner
+user3 | GET | user/loan | get all loans of users | 
 
 ### Loan
 Code | Method | URL| Description | Permission | Policy
 ------------ | -------------|-------------| ------------- | ------------- | -------------
-L1 | GET  | loans/{UserUUID} | get all loans of user| admin, user| User only get loans is activation
+L1 | GET  | loans/{UserUUID} | get all loans of user| admin|
 L2 | GET  | loans/{loanUUID} | get a loan details | admin, user | User only get owner and it is activation
 L3 | POST | loans/{UserUUID} | create a new loan | admin | 
 L4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
@@ -60,3 +61,12 @@ L5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have s
 Code | Method | URL| Description | Permission | Policy
 ------------ | -------------|-------------| ------------- | ------------- | -------------
 RP1 | PUT | repayments/{repayUUID} | User pay by periodic time  | user | Loan is activation and it is not pay yet
+
+## Events
+Code | Name | Description
+------------ | -------------|-------------
+EV1 | created_user | send email to user when admin create account
+EV2 | created_loan | send email, push notification to user
+EV3 | activation_loan| send email, push notification to user
+EV3 | repayment_loan_section| push notification to user, send email to admin.
+EV4 | paid_loan | push notification to user, send email to admin about user paid their loan
