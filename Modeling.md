@@ -18,10 +18,13 @@ Build a simple API that allows to handle user loans. Necessary entities will hav
 - Laravel (6.x)
 - Doctrine
 - Mysql
-- Restfull Apis
+- Restfull Apis.
 
 ### Follow
 <img src="https://www.plantuml.com/plantuml/img/VP51QiGm34NtFiLVTXRf4SgKRaiNXJc0ciY9mR62hJ3azfNToH26eHjZlgJtl-npKSgwpj6vbqjXwCIWPOcX9msIJg22MZWvPsT6rtLlD-5zc4Cw2Yw9CY9xXNYqiWCwV6GsM1f1I7p5Qfn7FGebUCbFYihp4id0ngpfMglZDA3PuMQRmpWrtyjE-9JHygcWRCKWJVlcXRQPapQpEwvmNxUzKn-PV_lP_9Tey5jB2VgHLM7lfsivXdlUbvY76YRN1BjxoFzCUERMDx3tsORtvDUW4tf9cgdNrqFcirtj9ty1">
+
+### Structures
+<img src="https://www.plantuml.com/plantuml/img/TP91JyCm38NFpQ_miJqWxgs4XWO8RcEQk4UfnoAIE3YfK8Nstt7QRHIXvL0fpv_wdksiKjQS1-yKjC-xtQPJS7C7M_mSC6N813f6qQ90DbiAS1yZVAkgtTAGaJjGrM_Dsxvt-AKP2m80TW-rEQ3vW8ZiRKf2DG3vW07g4LCpKGfE1rt2Ug_bsrmqW9IfH3WpeRTxLHrLjNJUaBDc5DU2L0lRIVzhEI5Bs-lM_-slHrXJo4pE8I-QVzFEzdggluGuvDISaa1lKzGc7ygC3NclGm_487FdSHvBYGJrqvof2D1kCKKA8YCpSGAFAUbtxERodBGw9-oaHGbPAhAlzUnn-reCX98j6-qSC4PADXEF4DcG_10aiExAYYybkQcZKijc6H_8Qnkcn_0OH1TAc9LuotFw0G00">
 
 ### Entities
 ### APIS
@@ -49,7 +52,7 @@ Code | Method | URL| Description | Permission | Policy
 ------------ | -------------|-------------| ------------- | ------------- | -------------
 L1 | GET  | loans/{UserUUID} | get all loans of user| admin, user| User only get loans is activation
 L2 | GET  | loans/{loanUUID} | get a loan details | admin, user | User only get owner and it is activation
-L3 | POST | loans | create a new loan | admin | 
+L3 | POST | loans/{UserUUID} | create a new loan | admin | 
 L4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
 L5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have status is draft
 
