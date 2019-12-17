@@ -52,4 +52,4 @@ Loan3 | POST | loans | create a new loan | admin |
 Loan4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
 Loan5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have status is draft
 Loan6 | PUT | loans/{loanUUID}/repayment | User repay a loan | user | user owner and loan is activation
-Loan7 | PUT | loans/{loanUUID}/accuracy | admin is accuracy user paid their loan| admin| 
+Loan7 | PUT | loans/{loanUUID}/accuracy | admin is accuracy user paid their loan| admin|
