@@ -21,8 +21,9 @@ Build a simple API that allows to handle user loans. Necessary entities will hav
 - Restfull Apis
 
 ### Follow
-<img src="https://www.plantuml.com/plantuml/img/VP71YiCm34Jl_eevjeVq4qgNlIvxAFG3l8cS618fo0ebVx-ssvHIIYycZ3Hlnl4fcLTRfj6vtIKHR23uUHvZwoqAx-4Joc3lN3uLJTCSxy9NDqL-5XoB4KOA1WceOmSq-5RACExXmNJ5aZcl-YYU4KHlG-8EbOKxKsC_LEXby_v8dyDDaDPaD5NjJBDV9sAhf7AJWdtGNbctqjdtAnR3MgFX_sGnv9zYIofB3yhRFIRgIWajoLjgr0-EG5JtEWf1itbhV8qse1KszQqTdZgVycT-ddy0">
+<img src="https://www.plantuml.com/plantuml/img/VP51QiGm34NtFiLVTXRf4SgKRaiNXJc0ciY9mR62hJ3azfNToH26eHjZlgJtl-npKSgwpj6vbqjXwCIWPOcX9msIJg22MZWvPsT6rtLlD-5zc4Cw2Yw9CY9xXNYqiWCwV6GsM1f1I7p5Qfn7FGebUCbFYihp4id0ngpfMglZDA3PuMQRmpWrtyjE-9JHygcWRCKWJVlcXRQPapQpEwvmNxUzKn-PV_lP_9Tey5jB2VgHLM7lfsivXdlUbvY76YRN1BjxoFzCUERMDx3tsORtvDUW4tf9cgdNrqFcirtj9ty1">
 
+### Entities
 ### APIS
 ### 1. Authentication
 Code | Method | URL| Description | Policy
