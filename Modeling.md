@@ -35,7 +35,7 @@ Code | Method | URL| Description | Policy
 ------------ | -------------| -------------| -------------| -------------
 auth_1 | Post| /auth/signin | User login to system | account was created by admin
 auth_2 | PUT | /auth/first-login?token=xxxxx | account need change password when first login |
-auth_3 | PUT | /auth/paswword-reset | account request reset password | 
+auth_3 | PUT | /auth/password-reset | account request reset password |
 auth_4 | PUT | /auth/password-change?token=xxxx | Change password for account|
 
 ### Users
