@@ -30,32 +30,31 @@ Build a simple API that allows to handle user loans. Necessary entities will hav
 <img src="https://www.plantuml.com/plantuml/img/jLPBRjim4Dtx55pQhNq1hMBK3HeWI8iqEG0ZqJPHYJH8AaPWzEwTuP0oAScAsw0RcHxE_yqywSOwRbpRrBDPMNDhsRCLnhBJZB4LanKhc5HEx8JnWhQLLS6iCrBjl40qNDQPv01EZjhaQeet8XFmqibN0KelMjTUKXh1dQZMhc0L79ni18KyuD-1kDJAcRPqsip9hO-n334ehmM45FKMz3z3AVE5Fw1QE7gbS8OsE5ao9Oxp1t749coUlhFAQRgcBERF_cTmM-wvseaVeVAW5VzschzZY-yrL-SMZtTOcj2f5eBTWSZZGhrhTAkm7xfzgQaRLMiWVQroNtWsmhf7o2PJvyPWmerGxbRaLzY7rXO-nv_-J3Xlju8WkpMwwMCn2TrG3jZP21wM5MfSXZn2WSjOIrTTfv0MThRAYc8Ph0t_9J3n9z4SQWGICCOAeon3qmgtzhNEHx17gmk8HkVN8ljVSVm7J28a7sbxkd99xp_cyzpdHt7WRoX-bw4YqTI03AwFH-XIsm4sjQ7cmZCILCjxib8t63iZigHllUb5iyxpO1glq3vm82ryZCyRRMVeGrpRj1KZa98QkSzmYHTTX8G4CK9AzM60XxGEJdV2VILM7SWVFF5suYvIpgcd2S_aeM-Pycom7da7WNJFxRxZw4NdDH6brVVf8RZ6UK9HaUyyNIAF4LDttk-3VX8GxuTbH689SSQOu38LJ7411Tq4VqaUTuclHBpE7AM9nbaydJUaVdT5o6Ud6pWLP5z8bGBGAr6lLk7xes3Vk8KHLM-pPEVndZIJ-sGNFYNtKfLrMy62gOgzybhw1OC7dr44r4s6_3g3V5R_nYQTqYcxq8cGNMy8fmpFTjayJSPAMek60Tz9ankXAlXQ_0C0">
 
 ### APIS
-### 1. Authentication
+### Authentication
 Code | Method | URL| Description | Policy
 ------------ | -------------| -------------| -------------| -------------
-auth1| Post| /auth/signin | User login to system | User was created by admin
-auth2| PUT| /auth/signout | User logout to system |
+auth_1 | Post| /auth/signin | User login to system | account was created by admin
+auth_2 | PUT | /auth/first-login?token=xxxxx | account need change password when first login |
+auth_3 | PUT | /auth/paswword-reset | account request reset password | 
+auth_4 | PUT | /auth/password-change?token=xxxx | Change password for account|
 
-### 2. In-app notification
-Code | Method | URL| Description| Policy
------------- | -------------| -------------| ------------- | -------------
-inapp1 | GET | notifies | get all notification of user 
-inapp2 | GET | notifies/{notifyUUID}| get a notify | user owner
-inapp2 | PUT | notifies/{notifyUUID}| mark read a notify | user owner
-
-### 3. User
+### Users
 Code | Method | URL| Description | Policy
 ------------ | -------------|-------------| ------------- | -------------
-user1 | GET | user | get user details | 
-user2 | PUT | user | update user details | user owner
-user3 | GET | user/loan | get all loans of users | 
+user1 | GET | /user/ | get user details | 
+user2 | PUT | /user/ | update user details | user owner
 
-### Loan
+### Customers
+Code | Method | URL| Description | Policy
+------------ | -------------|-------------| ------------- | -------------
+CUS1 | GET | customers/loans | get all loans of customer |
+
+### Loans
 Code | Method | URL| Description | Permission | Policy
 ------------ | -------------|-------------| ------------- | ------------- | -------------
-L1 | GET  | loans/{UserUUID} | get all loans of user| admin|
-L2 | GET  | loans/{loanUUID} | get a loan details | admin, user | User only get owner and it is activation
-L3 | POST | loans/{UserUUID} | create a new loan | admin | 
+L1 | GET  | loans/{customerUUID} | get all loans of customer| admin|
+L2 | GET  | loans/{loanUUID} | get a loan details | admin, customer | customer only get their loans and those is activation.
+L3 | POST | loans/{customerUUID} | create a new loan for customer | admin | 
 L4 | PUT  | loans/{loanUUID}/activation | activation a loan| admin | 
 L5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have status is draft
 
@@ -63,13 +62,20 @@ L5 | DELETE | loans/{loanUUID} | delete a loan | admin | only delete loan have s
 Code | Method | URL| Description | Permission
 ------------ | -------------|-------------| ------------- | -------------
 LT1 | POST | templates | create a template for loan | admin
-LT2 | PUT | templates/{templateUUID}| update a template of loan | admin
+LT2 | PUT | templates/{templateUUID}| update a loan template| admin
 LT3 | GET | templates| Get all template Loans| admin
 
 ### Repayments
 Code | Method | URL| Description | Permission | Policy
 ------------ | -------------|-------------| ------------- | ------------- | -------------
-RP1 | PUT | repayments/{repayUUID} | User pay by period time  | user | Loan is activation and it is not pay yet
+RP1 | PUT | repayments/{repayUUID} | Customer pay by period time  | Customer | Loan is activation and it is not pay yet
+
+### In-app notification
+Code | Method | URL| Description| Policy
+------------ | -------------| -------------| ------------- | -------------
+inapp1 | GET | notifies | get all notification of customer 
+inapp2 | GET | notifies/{notifyUUID}| get a notify | customer owner
+inapp2 | PUT | notifies/{notifyUUID}| mark read a notify | customer owner
 
 ## Events
 Code | Name | Description
