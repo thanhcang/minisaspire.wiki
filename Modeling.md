@@ -68,7 +68,7 @@ LT3 | GET | templates| Get all template Loans| admin
 ### Repayments
 Code | Method | URL| Description | Permission | Policy
 ------------ | -------------|-------------| ------------- | ------------- | -------------
-RP1 | PUT | repayments/{repayUUID} | Customer pay by period time  | Customer | Loan is activation and it is not pay yet
+RP1 | PUT | repayments/{repayUUID} | Customer pay by period time  | Customer | Loan is active and not paid yet
 
 ### In-app notification
 Code | Method | URL| Description| Policy
